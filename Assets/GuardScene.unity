@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ugg
       objectReference: {fileID: 0}
+    - target: {fileID: 7279926466991975201, guid: 87f465c82db6b484ca3ec1be1dd799fb, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1297381074}
     - target: {fileID: 7743435048063679030, guid: 87f465c82db6b484ca3ec1be1dd799fb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.9836137
@@ -174,10 +178,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6714142460789114917, guid: 87f465c82db6b484ca3ec1be1dd799fb, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 435291860}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 87f465c82db6b484ca3ec1be1dd799fb, type: 3}
 --- !u!1 &88647349
 GameObject:
@@ -951,24 +952,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1298533523}
   m_SourcePrefab: {fileID: 100100000, guid: 3dc4a0fc57551479ca6d1e8f3582ab28, type: 3}
---- !u!1 &435291855 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6714142460789114917, guid: 87f465c82db6b484ca3ec1be1dd799fb, type: 3}
-  m_PrefabInstance: {fileID: 40711646}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &435291860
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 435291855}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 870af51f6a6568e408df0855325734a7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AI
-  player: {fileID: 1297381074}
 --- !u!1001 &455244842
 PrefabInstance:
   m_ObjectHideFlags: 0

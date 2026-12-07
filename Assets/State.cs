@@ -30,6 +30,7 @@ public class State
     public State(GameObject _npc, NavMeshAgent _agent, Animator _anim, Transform _player)
     {
         npc = _npc;
+        //Debug.Log("A NavMesh não existe" + (_agent == null ? "não existe" : "existe"));
         agent = _agent;
         anim = _anim;
         stage = EVENT.ENTER;
